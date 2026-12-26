@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Openskill Agent — Offline-First AI Studio (28 Specialists, Desktop &amp; Android)</title>
+  <meta
+    name="description"
+    content="Openskill Agent v1.0.2 is an offline-first AI studio with 28 specialists, 29 skills, live Agent Computer, Telegram & WhatsApp phone control, silent background updates, and custom Openskill-1.7B local weights."
+  />
+  <meta property="og:title" content="Openskill Agent — Offline-First AI Studio" />
+  <meta property="og:description" content="28 AI specialists, real desktop control, phone remote via QR, custom Openskill-1.7B model, and zero-interruption updates on Windows, macOS, Linux & Android." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="Openskill Agent logo" class="brand-logo" />
+        <span class="brand-name">Openskill Agent</span>
+        <span class="version-pill">v1.0.2</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#specialists">28 Specialists</a>
+        <a href="#custom-model">Openskill-1.7B</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/immanuelpromise18-oss/openskill-agent" target="_blank" rel="noopener noreferrer" class="nav-github">GitHub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#downloads" class="btn btn-primary btn-sm">Download Free</a>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          <span>Offline-First · Zero API Key Required · Silent Updates</span>
+        </div>
+        <h1>
+          Your 28-Specialist AI Studio.<br />
+          <span class="gradient-text">Working Live on Your Computer.</span>
+        </h1>
+        <p class="hero-sub">
+          Plan launches, find verified public business contacts, analyze spreadsheets, mix real MIDI inside your DAW,
+          review contracts, and control everything from your phone — privately across Windows, macOS, Linux, and Android.
+        </p>
+
+        <div class="hero-cta-row">
+          <a id="smartDownloadBtn" href="#downloads" class="btn btn-primary btn-lg">
+            Download v1.0.2 Free
+          </a>
+          <a href="#specialists" class="btn btn-secondary btn-lg">
+            Explore 28 Specialists
+          </a>
+        </div>
+
+        <p class="hero-meta">
+          Apache-2.0 custom model pipeline included · Draft-First &amp; Sentinel safety locks · Updates silently when idle
+        </p>
+      </div>
+
+      <!-- Interactive 4-Tab Studio Preview -->
+      <div class="studio-shell" aria-label="Interactive Openskill Agent studio preview">
+        <div class="studio-windowbar">
+          <div class="win-dots"><span></span><span></span><span></span></div>
+          <div class="studio-tabs" role="tablist">
+            <button type="button" class="studio-tab active" role="tab" aria-selected="true" data-preview="computer">Agent Computer</button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-preview="specialists">28 Specialists</button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-preview="phone">Phone Remote</button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-preview="duet">Duet Hub</button>
+          </div>
+          <span class="live-chip">LIVE</span>
+        </div>
+
+        <div class="studio-body">
+          <!-- Tab 1: Agent Computer -->
+          <div class="preview-pane active" id="pane-computer">
+            <div class="preview-grid">
+              <div class="preview-chat">
+                <div class="chat-msg user">Create a 78 BPM Reggae MIDI groove and open it in FL Studio so I can watch live.</div>
+                <div class="chat-msg agent">
+                  <strong>Music Producer (DAW)</strong>
+                  <p>Loaded saved FL Studio guide. Built 4-track <code>roots_reggae_78bpm.mid</code> (One-Drop Drums, Bass, Skank Keys, Organ Bubble) and launched FL Studio.</p>
+                  <div class="mini-status"><span class="ok-dot"></span> Real .mid created · App guide verified · Sentinel clear</div>
+                </div>
+                <div class="chat-msg user">Update the app only after I finish this mix.</div>
+                <div class="chat-msg agent subtle">
+                  <strong>Silent Updater</strong>
+                  <p><code>v1.0.3</code> staged in background. Zero interruption — queued to apply right after your session goes idle.</p>
+                </div>
+              </div>
+              <div class="preview-screen">
+                <div class="screen-toolbar">FL Studio · Live Desktop Control</div>
+                <div class="daw-lanes">
+                  <div class="lane"><span>Drums</span><div class="clip indigo"></div><div class="clip indigo"></div></div>
+                  <div class="lane"><span>Bass</span><div class="clip emerald wide"></div></div>
+                  <div class="lane"><span>Skank</span><div class="clip amber"></div><div class="clip amber"></div><div class="clip amber"></div></div>
+                  <div class="lane"><span>Organ</span><div class="clip indigo wide"></div></div>
+                  <div class="sim-cursor" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: 28 Specialists -->
+          <div class="preview-pane" id="pane-specialists">
+            <div class="mini-spec-grid">
+              <button type="button" class="mini-spec" data-spec-id="team-lead"><strong>Team Lead</strong><span>Decomposes goals &amp; delegates</span></button>
+              <button type="button" class="mini-spec" data-spec-id="contact-researcher"><strong>Contact Researcher</strong><span>Verified public listings only</span></button>
+              <button type="button" class="mini-spec" data-spec-id="data-analyst"><strong>Data Analyst</strong><span>CSV/Excel stats &amp; HTML charts</span></button>
+              <button type="button" class="mini-spec" data-spec-id="music-producer"><strong>Music Producer</strong><span>Real DAW MIDI arrangements</span></button>
+              <button type="button" class="mini-spec" data-spec-id="security-expert"><strong>Cybersecurity Expert</strong><span>Audits leaks &amp; hardening</span></button>
+              <button type="button" class="mini-spec" data-spec-id="legal-counsel"><strong>Legal Counsel</strong><span>Flags risky contract clauses</span></button>
+              <button type="button" class="mini-spec" data-spec-id="sourcing-expert"><strong>Sourcing Expert</strong><span>MOQ, OEM &amp; supplier vetting</span></button>
+              <button type="button" class="mini-spec" data-spec-id="deal-negotiator"><strong>Deal Negotiator</strong><span>3-round counteroffer ladders</span></button>
+            </div>
+            <div class="mini-footer-note">Click any specialist above to jump to its prompt · 28 specialists · 29 <code>SKILL.md</code> playbooks</div>
+          </div>
+
+          <!-- Tab 3: Phone Remote -->
+          <div class="preview-pane" id="pane-phone">
+            <div class="phone-preview">
+              <div class="qr-card">
+                <div class="fake-qr" aria-hidden="true"></div>
+                <div>
+                  <strong>1-Scan Telegram / Wi-Fi QR</strong>
+                  <p>Pair your phone in one tap. Send voice notes (English STT), inspect live desktop screenshots via <code>/screen</code>, or approve actions remotely.</p>
+                </div>
+              </div>
+              <div class="tg-card">
+                <div class="tg-title">Approval Request · Draft #014</div>
+                <p>Send WhatsApp intro message to verified school lead?</p>
+                <div class="tg-buttons">
+                  <button type="button" class="tg-btn allow" id="previewAllowBtn">Allow</button>
+                  <button type="button" class="tg-btn deny" id="previewDenyBtn">Deny</button>
+                </div>
+                <div id="phoneApprovalStatus" class="preview-feedback" aria-live="polite">Payments &amp; destructive commands remain permanently locked.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Duet Hub -->
+          <div class="preview-pane" id="pane-duet">
+            <div class="duet-grid">
+              <div class="duet-col">
+                <div class="duet-head">Live Goal Checklist (click to toggle)</div>
+                <ul class="check-list">
+                  <li class="done"><button type="button" class="check-btn">Verify 28 specialist playbooks</button></li>
+                  <li class="done"><button type="button" class="check-btn">Run engine &amp; updater tests</button></li>
+                  <li class="doing"><button type="button" class="check-btn">Build Android APK &amp; Desktop bundles</button></li>
+                  <li><button type="button" class="check-btn">Publish release notes</button></li>
+                </ul>
+              </div>
+              <div class="duet-col">
+                <div class="duet-head">Drafts Inbox (Draft-First)</div>
+                <button type="button" class="draft-item" data-draft="WhatsApp · School Demo"><strong>WhatsApp · School Demo</strong><span>Awaiting review</span></button>
+                <button type="button" class="draft-item" data-draft="Supplier RFQ · MOQ 500"><strong>Supplier RFQ · MOQ 500</strong><span>Awaiting review</span></button>
+                <button type="button" class="draft-item" data-draft="Daily Briefing · 08:00"><strong>Daily Briefing · 08:00</strong><span>Scheduled</span></button>
+                <div id="duetPreviewStatus" class="preview-feedback" aria-live="polite">Click any checklist item or draft to test live state updates.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics Strip -->
+    <section class="metrics container" aria-label="Key numbers">
+      <div class="metric"><strong>28</strong><span>Specialist Agents</span></div>
+      <div class="metric"><strong>29</strong><span>Pro Skill Playbooks</span></div>
+      <div class="metric"><strong>100%</strong><span>Offline-First Ready</span></div>
+      <div class="metric"><strong>4</strong><span>Desktop &amp; Mobile OS</span></div>
+      <div class="metric"><strong>1.1 GB</strong><span>Openskill-1.7B Q4</span></div>
+      <div class="metric"><strong>0</strong><span>Forced Restarts</span></div>
+    </section>
+
+    <!-- 6-Card Bento Features -->
+    <section id="features" class="section container">
+      <div class="section-head">
+        <span class="section-tag">Superpowers</span>
+        <h2>Built for Real Work, Not Just Chat Bubbles</h2>
+        <p>Every specialist operates with real files, saved app mastery guides, human approvals, and silent updates.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card wide">
+          <div class="card-icon indigo">01</div>
+          <h3>Agent Computer &amp; Universal App Mastery</h3>
+          <p>Watch your agent open desktop apps, read saved workflow guides, move the cursor, create real <code>.mid</code> tracks in FL Studio or Ardour, and build real deliverables right in front of you.</p>
+          <div class="chip-row">
+            <span>Live Screen View</span><span>Saved App Guides</span><span>Emergency Stop Ctrl+Shift+Esc</span>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-icon emerald">02</div>
+          <h3>Silent Background Updates</h3>
+          <p>Downloads new releases quietly in the background while you work. Never steals focus or interrupts an active task — applies only when idle or on your next restart.</p>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-icon amber">03</div>
+          <h3>Phone Remote (TG · WA · Wi-Fi)</h3>
+          <p>Pair in one QR scan using Telegram, WhatsApp, or the built-in offline Wi-Fi PWA. Tap inline <strong>Allow / Deny</strong> buttons, send voice notes, or check <code>/screen</code> anywhere.</p>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-icon indigo">04</div>
+          <h3>Duet Proactive Partner</h3>
+          <p>Live Goal Checklists, Drafts Inbox, daily scheduled briefings, offline-to-online task queue, and stdio MCP connectors that pick up automatically when you reconnect.</p>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-icon emerald">05</div>
+          <h3>Real Outputs, Zero Fake Data</h3>
+          <p>Strict anti-hallucination training rejects invented phone numbers and beep scripts. Produces verified directory lookups, real CSV/Excel dashboards, and genuine MIDI files.</p>
+        </article>
+
+        <article class="bento-card wide">
+          <div class="card-icon amber">06</div>
+          <h3>Sentinel Safety Locks &amp; Plain-English Approvals</h3>
+          <p>No walls of raw terminal text when asking permission. Clean human cards explain exactly <em>what</em> is requested, with progressive trust levels and permanent hard-locks blocking unapproved payments, secret leaks, or destructive out-of-workspace writes.</p>
+          <div class="chip-row">
+            <span>Draft-First</span><span>Secret Masking</span><span>Payment Hard-Lock</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive 28 Specialists Explorer -->
+    <section id="specialists" class="section container">
+      <div class="section-head">
+        <span class="section-tag">Full Roster</span>
+        <h2>Meet All 28 Built-In Specialists</h2>
+        <p>Filter by team or search any capability. Click a specialist to preview a ready-to-run prompt.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" id="categoryFilters" role="group" aria-label="Filter specialists by team">
+          <button type="button" class="filter-pill active" data-cat="All">All (28)</button>
+          <button type="button" class="filter-pill" data-cat="Leadership">Leadership</button>
+          <button type="button" class="filter-pill" data-cat="Growth & Leads">Growth &amp; Leads</button>
+          <button type="button" class="filter-pill" data-cat="Engineering & Data">Engineering &amp; Data</button>
+          <button type="button" class="filter-pill" data-cat="Creative & Media">Creative &amp; Media</button>
+          <button type="button" class="filter-pill" data-cat="Commerce & Ops">Commerce &amp; Ops</button>
+          <button type="button" class="filter-pill" data-cat="Legal & Security">Legal &amp; Security</button>
+        </div>
+        <input type="search" id="specialistSearch" class="search-input" placeholder="Search 28 specialists (e.g. reggae, legal, seo, midi)..." aria-label="Search specialists" />
+      </div>
+
+      <div id="promptPreviewBar" class="prompt-preview hidden" role="status">
+        <div>
+          <span class="prompt-label" id="promptSpecName">Selected Specialist</span>
+          <code id="promptSpecText"></code>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm copy-btn" id="copyPromptBtn">Copy Prompt</button>
+      </div>
+
+      <div id="specialistsGrid" class="specialists-grid"></div>
+    </section>
+
+    <!-- Custom Model Section -->
+    <section id="custom-model" class="section container">
+      <div class="section-head">
+        <span class="section-tag">Own Your Weights</span>
+        <h2>Train Your Own <code>Openskill-1.7B</code> Model for Free</h2>
+        <p>Built on Apache-2.0 <strong>Qwen3</strong> weights with Unsloth + QLoRA on a free Google Colab T4 GPU. Export directly to GGUF and run offline with zero API keys.</p>
+      </div>
+
+      <div class="model-grid">
+        <div class="model-card featured">
+          <div class="model-badge">Recommended First</div>
+          <h3>Openskill-1.7B</h3>
+          <div class="model-size">~1.1 GB <span>Q4_K_M GGUF</span></div>
+          <ul>
+            <li>Base: <code>unsloth/Qwen3-1.7B-unsloth-bnb-4bit</code> (Apache-2.0)</li>
+            <li>Runs smoothly on CPU-only laptops &amp; Android</li>
+            <li>Auto-prioritized by Built-In Brain on port <code>11435</code></li>
+            <li>Trains in minutes on free Google Colab T4 (15 GB VRAM)</li>
+          </ul>
+        </div>
+        <div class="model-card">
+          <div class="model-badge muted">Desktop Pro</div>
+          <h3>Openskill-4B</h3>
+          <div class="model-size">~2.5 GB <span>Q4_K_M GGUF</span></div>
+          <ul>
+            <li>Base: <code>unsloth/Qwen3-4B-unsloth-bnb-4bit</code> (Apache-2.0)</li>
+            <li>Stronger multi-step reasoning &amp; complex tool chaining</li>
+            <li>Ideal for 16 GB+ RAM laptops &amp; desktops</li>
+            <li>Uses the exact same dataset &amp; Colab notebook</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="steps-card">
+        <div class="step-item">
+          <span class="step-num">1</span>
+          <div>
+            <strong>Generate your dataset locally (zero extra deps)</strong>
+            <div class="code-copy-row">
+              <code>python3 training/generate_dataset.py</code>
+              <button type="button" class="copy-btn" data-copy="python3 training/generate_dataset.py">Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">2</span>
+          <div>
+            <strong>Run free Colab T4 notebook</strong>
+            <p>Open <code>training/Openskill_1_7B_Colab_FineTune.ipynb</code> in Google Colab, select <strong>T4 GPU</strong>, and click <strong>Run All</strong> to export <code>openskill-1.7b-q4_k_m.gguf</code>.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">3</span>
+          <div>
+            <strong>Install into Built-In Brain (or Ollama) in 1 command</strong>
+            <div class="code-copy-row">
+              <code>python3 training/install_gguf.py ~/Downloads/openskill-1.7b-q4_k_m.gguf</code>
+              <button type="button" class="copy-btn" data-copy="python3 training/install_gguf.py ~/Downloads/openskill-1.7b-q4_k_m.gguf">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Platform Downloads -->
+    <section id="downloads" class="section container">
+      <div class="section-head">
+        <span class="section-tag">Release v1.0.2</span>
+        <h2>One Studio Across Desktop &amp; Mobile</h2>
+        <p>Automated builds for Windows, macOS, Linux, and Android — with silent background updates built right in.</p>
+      </div>
+
+      <div class="download-grid">
+        <article class="dl-card" data-os="windows">
+          <div class="dl-header-row">
+            <div class="dl-os">Windows</div>
+            <span class="dl-live-badge hidden" data-badge-os="windows">Direct Download Ready</span>
+          </div>
+          <div class="dl-format">NSIS Installer (.exe)</div>
+          <p>Windows 10/11 (x64) with Embedded Brain &amp; Agent Computer support.</p>
+          <a href="https://github.com/immanuelpromise18-oss/openskill-agent/releases" data-download-os="windows" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Download .exe</a>
+        </article>
+        <article class="dl-card" data-os="mac">
+          <div class="dl-header-row">
+            <div class="dl-os">macOS</div>
+            <span class="dl-live-badge hidden" data-badge-os="mac">Direct Download Ready</span>
+          </div>
+          <div class="dl-format">Disk Image (.dmg)</div>
+          <p>Apple Silicon &amp; Intel Macs with native notifications &amp; voice mode.</p>
+          <a href="https://github.com/immanuelpromise18-oss/openskill-agent/releases" data-download-os="mac" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Download .dmg</a>
+        </article>
+        <article class="dl-card" data-os="linux">
+          <div class="dl-header-row">
+            <div class="dl-os">Linux</div>
+            <span class="dl-live-badge hidden" data-badge-os="linux">Direct Download Ready</span>
+          </div>
+          <div class="dl-format">AppImage &amp; .deb</div>
+          <p>Kali, Ubuntu, Debian &amp; Fedora with Wayland/X11 desktop control.</p>
+          <a href="https://github.com/immanuelpromise18-oss/openskill-agent/releases" data-download-os="linux" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Download AppImage</a>
+        </article>
+        <article class="dl-card" data-os="android">
+          <div class="dl-header-row">
+            <div class="dl-os">Android</div>
+            <span class="dl-live-badge hidden" data-badge-os="android">Direct Download Ready</span>
+          </div>
+          <div class="dl-format">APK &amp; Offline Wi-Fi PWA</div>
+          <p>Standalone API mode or Laptop Companion mode with all 28 specialists.</p>
+          <a href="https://github.com/immanuelpromise18-oss/openskill-agent/releases" data-download-os="android" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Download .apk</a>
+        </article>
+      </div>
+
+      <div class="source-box">
+        <div>
+          <strong>Run from source</strong>
+          <p>Zero Python pip packages required for the core engine.</p>
+        </div>
+        <div class="code-copy-row">
+          <code>git clone https://github.com/immanuelpromise18-oss/openskill-agent.git &amp;&amp; npm --prefix openskill-agent/shell start</code>
+          <button type="button" class="copy-btn" data-copy="git clone https://github.com/immanuelpromise18-oss/openskill-agent.git && npm --prefix openskill-agent/shell start">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section container">
+      <div class="section-head">
+        <span class="section-tag">Why Openskill</span>
+        <h2>Openskill Agent vs Cloud-Only Chatbots</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th class="highlight-col">Openskill Agent v1.0.2</th>
+              <th>Cloud-Only AI Chatbots</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Works offline with zero API key</td><td class="highlight-col yes">Yes (Built-In Brain + GGUF)</td><td class="no">No</td></tr>
+            <tr><td>28 specialists + 29 local skills</td><td class="highlight-col yes">Included locally</td><td class="no">Prompt copying</td></tr>
+            <tr><td>Controls real desktop apps &amp; DAWs</td><td class="highlight-col yes">Live screen &amp; app guides</td><td class="no">Text only</td></tr>
+            <tr><td>Telegram / WhatsApp / Offline QR control</td><td class="highlight-col yes">Built in</td><td class="no">Requires third-party bots</td></tr>
+            <tr><td>Train your own custom weights free</td><td class="highlight-col yes">Openskill-1.7B / 4B pipeline</td><td class="no">Locked proprietary model</td></tr>
+            <tr><td>Silent non-interrupting updates</td><td class="highlight-col yes">Staged in background, apply when idle</td><td class="no">Forced page reloads</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Do I need Ollama or a paid API key to start?</summary>
+          <p>No. Openskill Agent starts with the Built-In Brain (<code>llama-server</code> + local GGUF on port <code>11435</code>). You can optionally add Ollama, OmniRoute, or any OpenAI-compatible API key later.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will updates interrupt me while I am working or chatting?</summary>
+          <p>Never. Updates download silently in the background into <code>~/.openskill-agent/updates/</code>. If an agent task is running, clicking apply queues it until the task finishes—or simply applies cleanly on your next restart.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I train Openskill-1.7B without an NVIDIA GPU?</summary>
+          <p>Yes. Generate the dataset locally on any CPU laptop with <code>python3 training/generate_dataset.py</code>, then run <code>training/Openskill_1_7B_Colab_FineTune.ipynb</code> on a free Google Colab T4 GPU to export your quantized <code>.gguf</code> model.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does phone control stay secure?</summary>
+          <p>Phone pairing uses 1-scan QR codes, 6-digit rotating pairing codes, and explicit desktop approval (<strong>Allow This Phone</strong>). Secrets are masked and payments/destructive actions stay permanently locked.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="" class="brand-logo sm" />
+        <span><strong>Openskill Agent</strong> · v1.0.2</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#custom-model">Openskill-1.7B</a>
+        <a href="#downloads">Downloads</a>
+        <a href="https://github.com/immanuelpromise18-oss/openskill-agent" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="footer-copy">Offline-first AI studio built for privacy, speed, and real-world output.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Per-OS Download & Quick-Install Modal -->
+  <div id="downloadModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="downloadModalOsLabel">Openskill Agent v1.0.2</span>
+          <h3 id="downloadModalTitle">Quick Install</h3>
+        </div>
+        <button type="button" id="downloadModalClose" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-notice">
+        Prebuilt installers publish automatically on GitHub Releases after running <code>git push -u origin main --tags</code>. Use the ready command below right now:
+      </div>
+      <div class="modal-block">
+        <span class="modal-label" id="downloadModalCmdLabel">Run / Build Command</span>
+        <div class="code-copy-row">
+          <code id="downloadModalCmd"></code>
+          <button type="button" class="copy-btn" id="downloadModalCopyBtn">Copy</button>
+        </div>
+      </div>
+      <p class="modal-note" id="downloadModalNote"></p>
+      <div class="modal-footer">
+        <a href="https://github.com/immanuelpromise18-oss/openskill-agent" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open GitHub Repo</a>
+        <a href="https://github.com/immanuelpromise18-oss/openskill-agent/releases" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Check Releases</a>
+        <button type="button" id="downloadModalDoneBtn" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
